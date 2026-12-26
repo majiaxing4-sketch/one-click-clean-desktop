@@ -1,0 +1,19 @@
+# 编译产物 / 下载包（发布在 GitHub Releases）
+*.exe
+*.pdb
+*.zip
+release/
+_test/
+
+# 本机测试输出（会带本机路径和进程列表，不进仓库）
+tests/bin/
+tests/*-result.txt
+tests/plan-preview.tsv
+*.log
+
+# 编辑器 / 系统垃圾
+.vs/
+.vscode/
+*.user
+Thumbs.db
+desktop.ini
